@@ -1,0 +1,8 @@
+[package]
+name = "cmmc-nist-800-171-sprs"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-Float Rust 2021 US DoD CMMC 2.0 & NIST SP 800-171 SPRS Score (-203..+110) & POA&M Invariant Engine"
+license = "MIT"
+
+[dependencies]
